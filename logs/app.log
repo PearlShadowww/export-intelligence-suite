@@ -1,0 +1,22 @@
+2025-08-17 20:53:42 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 20:57:33 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 20:58:20 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 21:04:29 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 21:06:39 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 21:07:12 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 21:08:59 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 21:09:20 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 21:10:40 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 21:12:21 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 21:12:46 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 21:13:14 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 21:13:21 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 21:13:28 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 21:18:40 - config.logging - INFO - logging - setup_logging - 64 - Logging configuration initialized
+2025-08-17 21:18:40 - uvicorn.error - INFO - server - serve - 76 - Started server process [6276]
+2025-08-17 21:18:40 - uvicorn.error - INFO - on - startup - 46 - Waiting for application startup.
+2025-08-17 21:18:40 - uvicorn.error - INFO - on - startup - 60 - Application startup complete.
+2025-08-17 21:18:50 - uvicorn.access - INFO - httptools_impl - send - 496 - 127.0.0.1:63234 - "GET /health HTTP/1.1" 200
+2025-08-17 21:18:50 - uvicorn.access - INFO - httptools_impl - send - 496 - 127.0.0.1:63234 - "GET /favicon.ico HTTP/1.1" 404
+2025-08-17 21:18:58 - uvicorn.access - INFO - httptools_impl - send - 496 - 127.0.0.1:63245 - "GET /docs HTTP/1.1" 200
+2025-08-17 21:18:59 - uvicorn.access - INFO - httptools_impl - send - 496 - 127.0.0.1:63245 - "GET /openapi.json HTTP/1.1" 200

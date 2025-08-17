@@ -1,0 +1,7 @@
+# Export Software Suite Requirements
+# This file includes all dependencies for the project
+
+# Backend dependencies
+-r backend/requirements.txt
+
+# Additional project-level dependencies can be added here

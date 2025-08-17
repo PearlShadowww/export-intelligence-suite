@@ -1,0 +1,7 @@
+# Minimal requirements for Python 3.13 - latest versions
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+python-dotenv
+pytest
